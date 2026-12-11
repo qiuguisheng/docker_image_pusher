@@ -1,3 +1,4 @@
+glpi/glpi:latest
 netdisco:latest
 bytemark/webdav
 debian:stable
