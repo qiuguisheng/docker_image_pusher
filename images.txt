@@ -1,4 +1,3 @@
-oxidized/oxidized:latest
 glpi/glpi:latest
 netdisco:latest
 bytemark/webdav
